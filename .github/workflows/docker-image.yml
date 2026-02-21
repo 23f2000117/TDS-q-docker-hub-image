@@ -20,4 +20,4 @@ jobs:
         uses: docker/build-push-action@v4
         with:
           push: true
-          tags: suruchipriya/TDS-q-docker-hub-image:23f2000117
+          tags: suruchipriya/q-docker-hub-image:23f2000117
